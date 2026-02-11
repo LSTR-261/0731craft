@@ -1,0 +1,13 @@
+name = "Bewitchment Tweaks"
+filename = "bewitchment-tweaks-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "47dd22cdccbff445717c6075475c28eb8ef3c2cb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7432090
+project-id = 1423426

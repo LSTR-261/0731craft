@@ -1,0 +1,13 @@
+name = "Legendary Tooltips x Traveler's Backpack Fix"
+filename = "ltxtbfix-1.20.1-fabric-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c0f4e3d896caef29451138fe71c16e44bf5a2a17"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7456139
+project-id = 1423123

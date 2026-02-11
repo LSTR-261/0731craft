@@ -1,0 +1,13 @@
+name = "Traveler's Backpack [Fabric]"
+filename = "travelersbackpack-fabric-1.20.1-9.1.49.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f03a60eae7d36270aa69678158f8ab4fce51fd82"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7548097
+project-id = 541171
