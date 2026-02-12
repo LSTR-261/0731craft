@@ -1,13 +1,13 @@
-name = "Ashen 16x Mod Compatibility [DEPRECATED] "
+name = "Ashen 16x Mod Compatibility [DEPRECATED]"
 filename = "Ashen_Mod_Compatibility.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "5b45c12f5431a53938c94b57f8b00183ad0d66e6"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/O7XvzQkN/versions/i1wOdqoH/Ashen_Mod_Compatibility.zip"
+hash-format = "sha512"
+hash = "fcc3b385347b5c6795417269b6220c3d9bd63a84217d8c7dcd170d85065883f19884a84259271f30c5478739968f57fe9d14f595684fe8c208d3f1ced589a091"
 
 [update]
-[update.curseforge]
-file-id = 5424221
-project-id = 1028450
+[update.modrinth]
+mod-id = "O7XvzQkN"
+version = "i1wOdqoH"

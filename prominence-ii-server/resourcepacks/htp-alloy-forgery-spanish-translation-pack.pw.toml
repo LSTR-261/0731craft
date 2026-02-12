@@ -1,13 +1,13 @@
 name = "[HTP] Alloy Forgery | Spanish Translation Pack"
 filename = "HTP-Alloy_forgery-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "6e1cb9ef1b4e72d6c61075a864d3db0c2e5d51b3"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/91jle0XM/versions/BOodGOJG/HTP-Alloy_forgery-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "dd0819f4569c75795ce2ad1476238856c4a6bb2a22a96eac53f6b804d5d8b5eafcfa52287b4cd6c6899f7c65de59a122c7812f918460f593baf4e950adfdf7e8"
 
 [update]
-[update.curseforge]
-file-id = 6934883
-project-id = 1335988
+[update.modrinth]
+mod-id = "91jle0XM"
+version = "BOodGOJG"

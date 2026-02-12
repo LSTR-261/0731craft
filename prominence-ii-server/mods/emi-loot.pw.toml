@@ -3,11 +3,11 @@ filename = "emi_loot-0.7.6+1.20.1+fabric.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "1f42910271924d94108a694c0769fdb2bcc503e6"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/qbbO7Jns/versions/qGaKqaNB/emi_loot-0.7.6%2B1.20.1%2Bfabric.jar"
+hash-format = "sha512"
+hash = "c17bb9848c50d642a1191c06bbd2604e5302bf5e33f5754da1a91c0e144768ea0448aacaa5587273446d2d300ebd0e3fd4087857fc51dd0078311f05c9a359fc"
 
 [update]
-[update.curseforge]
-file-id = 6449085
-project-id = 681783
+[update.modrinth]
+mod-id = "qbbO7Jns"
+version = "qGaKqaNB"

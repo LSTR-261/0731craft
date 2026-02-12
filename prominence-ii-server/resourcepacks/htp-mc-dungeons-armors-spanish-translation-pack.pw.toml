@@ -1,13 +1,13 @@
 name = "[HTP] MC Dungeons Armors | Spanish Translation Pack"
 filename = "HTP-Mcda-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "0542823853432f99907c75f39ad2747b7ecdbad8"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/Wp1eCPRb/versions/RvVm0I9b/HTP-Mcda-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "c89c269eac09f7c7bbe95fc25673d7dbff0ca7ddf74a8ac8b81f0149c3502082522059d46a71ca8bdb891f8106d9a4cfc97496180520f2c5c9d11bb6c40d5bc8"
 
 [update]
-[update.curseforge]
-file-id = 6934762
-project-id = 1335962
+[update.modrinth]
+mod-id = "Wp1eCPRb"
+version = "RvVm0I9b"

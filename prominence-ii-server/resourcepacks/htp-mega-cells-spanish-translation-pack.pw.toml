@@ -1,13 +1,13 @@
 name = "[HTP] MEGA Cells | Spanish Translation Pack"
 filename = "HTP-Megacells-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "76d3661ea66308fa74c3d1cdb9f4bb56705fbcfb"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/vIMJ9yGd/versions/FHLZWF7j/HTP-Megacells-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "e0041936402850ab2090399072ba7c16290b8af4e0d7edd7617fa91ac7ebf349f677bd39c2b32530623232acd20069e48b257060025344dbbd798798f68126b9"
 
 [update]
-[update.curseforge]
-file-id = 6932683
-project-id = 1335571
+[update.modrinth]
+mod-id = "vIMJ9yGd"
+version = "FHLZWF7j"

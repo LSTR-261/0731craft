@@ -1,13 +1,13 @@
 name = "[HTP] Tierify | Spanish Translation Pack"
 filename = "HTP-Tierify-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "a40ac3e01ed6cfa7202776fab0815b71374e7e57"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/leeLBFjP/versions/x2oRtzUp/HTP-Tierify-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "7e4988bf164f17331c3ef0931cf11e2d59bcb4e73439be552b01b2e72bebb91bf0b6fa1c9a6a0cdda2635fb0230473bbfbb82126cf0d51cb7915029888b115f1"
 
 [update]
-[update.curseforge]
-file-id = 6932892
-project-id = 1335604
+[update.modrinth]
+mod-id = "leeLBFjP"
+version = "x2oRtzUp"

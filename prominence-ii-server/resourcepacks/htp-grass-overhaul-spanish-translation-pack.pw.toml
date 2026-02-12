@@ -1,13 +1,13 @@
 name = "[HTP] Grass Overhaul | Spanish Translation Pack"
 filename = "HTP-Grassoverhaul-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "b073904b12d162a95d12a30b8a8c74ab2f2fbce1"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/IyuSNy0h/versions/HAP3rA6K/HTP-Grassoverhaul-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "d88bc1cabd6cf76c2a3ea0868857cd8911c11ef7c9b5ca5d1553131d0388a715b1face863ef56462fc514ad19ca09cecd5e8352a0698ef6f477285b6595559f2"
 
 [update]
-[update.curseforge]
-file-id = 6932821
-project-id = 1335587
+[update.modrinth]
+mod-id = "IyuSNy0h"
+version = "HAP3rA6K"

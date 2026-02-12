@@ -1,0 +1,13 @@
+name = "MC-267125"
+filename = "MC-267125-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/WnTJHH6t/versions/ZgsnujZI/MC-267125-1.0.0.jar"
+hash-format = "sha512"
+hash = "a2191f978d767dd9a8c8f1c6a8332fff440db34e230c535ac3e3e87b1cc6b16c9e4f7b5d01ec16313092f208bfca585e4136fb57b88c20927fa562ab26daaf89"
+
+[update]
+[update.modrinth]
+mod-id = "WnTJHH6t"
+version = "ZgsnujZI"

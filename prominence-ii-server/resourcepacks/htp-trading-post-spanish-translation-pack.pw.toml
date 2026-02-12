@@ -1,13 +1,13 @@
 name = "[HTP] Trading Post | Spanish Translation Pack"
 filename = "HTP-Tradingpost-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "1d571c4def92b92e1224e47ec78ea2c11f1b1c71"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/avWY5vuw/versions/DK0YLHdf/HTP-Tradingpost-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "f4375e1193b39820145b3a9bfab999116b806e972929181ec2fa0eb01f4e1124a3a4fa7ebae71e5c2912b440ae8e9a4332accf37e35d4120c9704f4dbb63b313"
 
 [update]
-[update.curseforge]
-file-id = 6932863
-project-id = 1335600
+[update.modrinth]
+mod-id = "avWY5vuw"
+version = "DK0YLHdf"

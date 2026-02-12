@@ -1,13 +1,13 @@
 name = "Industrial Revolution EMI Plugin"
 filename = "indrev-emi-plugin-1.0.1.jar"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "fb51ad9ba34493548063e58a442bf65d3a9216e7"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/tk1E0xil/versions/ilNp6yqj/indrev-emi-plugin-1.0.1.jar"
+hash-format = "sha512"
+hash = "0072e79f8ba1d351dbc58b410f5c72d359426c38026f4f4f7d5e314d8841604a028e9044bb00fef9e4d72680d64696413f812046a024e9e38ced91694fc98a45"
 
 [update]
-[update.curseforge]
-file-id = 6814788
-project-id = 1308125
+[update.modrinth]
+mod-id = "tk1E0xil"
+version = "ilNp6yqj"

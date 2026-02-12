@@ -1,13 +1,13 @@
 name = "[HTP] Windchimes | Spanish Translation Pack"
 filename = "HTP-Windchimes-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "9c63b4226a288738b6e5738e4b8a795161db8866"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/zd8k78Da/versions/CZfepbCk/HTP-Windchimes-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "0590e15e3d5fb64e1f161c4a0c7d03894b55ce30bc626019db037fb562e4c0e5c763d7eef59e401f69bbd532d607afe0f8d121dfbe463eba34a97afc776cab5d"
 
 [update]
-[update.curseforge]
-file-id = 6932855
-project-id = 1335596
+[update.modrinth]
+mod-id = "zd8k78Da"
+version = "CZfepbCk"

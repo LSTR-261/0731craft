@@ -3,11 +3,11 @@ filename = "minecells-1.9.2.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "b372a259eb8e69f1f3bd3e38d5f055169a60997b"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/9Qdvz1OV/versions/f2UHw9ST/minecells-1.9.2.jar"
+hash-format = "sha512"
+hash = "6a1fed281b6d922db2bc8540a6fc02f1c5ecd0da5875cefa8cd269770cb2832f91028cbdecf86eef2c5f3ffb5dc44dd61ba21e416f098bee4364d1c640227ec7"
 
 [update]
-[update.curseforge]
-file-id = 6077063
-project-id = 618790
+[update.modrinth]
+mod-id = "9Qdvz1OV"
+version = "f2UHw9ST"

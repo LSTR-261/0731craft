@@ -1,13 +1,13 @@
 name = "Build Guide"
 filename = "BuildGuide-1.20-0.4.6.jar"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "b7417573286fce08b8ace20b93b821e3c522fdcb"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/XwBDibES/versions/bsFiRyZS/BuildGuide-1.20-0.4.6.jar"
+hash-format = "sha512"
+hash = "52158357c295748a60dba99fe901446487d5632ef54658d9265bf51c07e36cefd63e5766d9d3a7293a36f2c8d2c8de0c97cfa3ebf123f18021d9ef714575020d"
 
 [update]
-[update.curseforge]
-file-id = 6811700
-project-id = 465690
+[update.modrinth]
+mod-id = "XwBDibES"
+version = "bsFiRyZS"

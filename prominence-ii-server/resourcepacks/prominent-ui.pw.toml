@@ -1,13 +1,13 @@
 name = "Prominent UI"
 filename = "Prominent-UI-1.20.1.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "1aff53493a964821e0a050a9bb08f86b114720fc"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/A57yBY4O/versions/1dL1EavJ/Prominent-UI-1.20.1.zip"
+hash-format = "sha512"
+hash = "da35a030a4843264c0ad7dacb1233b7aa8659a2e112338c63eec13a8c3181f6b48a3b14ee2b8d0812115df4d2b4bc3b7401f45d85ec6dff18532cd1fe2e7891e"
 
 [update]
-[update.curseforge]
-file-id = 6371827
-project-id = 914315
+[update.modrinth]
+mod-id = "A57yBY4O"
+version = "1dL1EavJ"

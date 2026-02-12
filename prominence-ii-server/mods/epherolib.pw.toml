@@ -3,11 +3,11 @@ filename = "EpheroLib-1.20.1-FABRIC-1.2.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "5a54bffb127857fe0d62a8708c5789db49ad71fd"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/DIIgdJzf/versions/ZmhVIn61/EpheroLib-1.20.1-FABRIC-1.2.0.jar"
+hash-format = "sha512"
+hash = "79515283562b8ed7b133d725ec2944d328338dc4d46045eb16d4a451358533eb416482020e20add4996331ca608466b77f80213f2d91624e7c95ae16c538b646"
 
 [update]
-[update.curseforge]
-file-id = 4949797
-project-id = 885449
+[update.modrinth]
+mod-id = "DIIgdJzf"
+version = "ZmhVIn61"

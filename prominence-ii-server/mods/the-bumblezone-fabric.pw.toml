@@ -1,13 +1,13 @@
-name = "The Bumblezone (Fabric)"
+name = "The Bumblezone - Fabric"
 filename = "the_bumblezone-7.8.3+1.20.1-fabric.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "44a3c09b0a46f4a2383fd4fa7c35cb0e40a36a62"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/eA8SXqWL/versions/aSFaiJL7/the_bumblezone-7.8.3%2B1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "9376fca5c22530ec7614d6bf0d2469bbed68c9df232f6b902af1d4410a66f7990ee3f0e75f8beea6f6285068c740e5a3635e87b9759d8903b4fdcf33550632be"
 
 [update]
-[update.curseforge]
-file-id = 6960919
-project-id = 363949
+[update.modrinth]
+mod-id = "eA8SXqWL"
+version = "aSFaiJL7"

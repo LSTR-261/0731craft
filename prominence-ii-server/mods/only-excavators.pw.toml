@@ -3,11 +3,11 @@ filename = "OnlyExcavators-1.20.1-0.8.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "f52be939d4c2afa695198f15e3b4b9ebd26ab145"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/xkayuCFC/versions/MdKHS9zG/OnlyExcavators-1.20.1-0.8.jar"
+hash-format = "sha512"
+hash = "de88357b0b1104236030d9e9a6321917bd10366cdb274e85a43841136d559cc49a291faeb01ad3fd351ee0de7b701bd88e13c9b911cbccf353928905c7f116af"
 
 [update]
-[update.curseforge]
-file-id = 7249913
-project-id = 916271
+[update.modrinth]
+mod-id = "xkayuCFC"
+version = "MdKHS9zG"

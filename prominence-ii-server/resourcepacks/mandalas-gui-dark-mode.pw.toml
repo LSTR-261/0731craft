@@ -1,0 +1,13 @@
+name = "Mandala's GUI - Dark mode"
+filename = "MandalasGUI+Modded_Dakmode_v4.5.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/h6zxsNVF/versions/vAtsqZtq/MandalasGUI%2BModded_Dakmode_v4.5.zip"
+hash-format = "sha512"
+hash = "dd2c74905dc10b7230d6e7ae2c30da8a5fd66fbd246bec370b7f4d236e76228cdab74d4a8dccdc250d96529e4085e348d92df83a98bc86118f1ac69cb534c982"
+
+[update]
+[update.modrinth]
+mod-id = "h6zxsNVF"
+version = "vAtsqZtq"

@@ -1,13 +1,13 @@
 name = "Legendary Tooltips x Traveler's Backpack Fix"
 filename = "ltxtbfix-1.20.1-fabric-1.0.1.jar"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "c0f4e3d896caef29451138fe71c16e44bf5a2a17"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/QDRnCqG7/versions/qpWxmGlD/ltxtbfix-1.20.1-fabric-1.0.1.jar"
+hash-format = "sha512"
+hash = "6f561a6bdc26964faf6123cbe260e81cffacd23a666d337fddb37a1fd203395bc343097a7a2357e55f52da1b6235b2f70ced01d6bf943b33720b6d62b0629f5f"
 
 [update]
-[update.curseforge]
-file-id = 7456139
-project-id = 1423123
+[update.modrinth]
+mod-id = "QDRnCqG7"
+version = "qpWxmGlD"

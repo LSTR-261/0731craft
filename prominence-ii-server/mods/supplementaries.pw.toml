@@ -3,11 +3,11 @@ filename = "supplementaries-1.20-3.1.37-fabric.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "1d9793b04eda0bb1c6b1bd5b1a3502a4216c86da"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/7Z1u8P8P/supplementaries-1.20-3.1.37-fabric.jar"
+hash-format = "sha512"
+hash = "044d33a1f4b24094c21d94e5168155d6cc76fccd9d49962ec3b25e20e79aff0fb93e70803fd1c132ba44b65112e5b96dc985577c671c73c68bd0586bedb5f184"
 
 [update]
-[update.curseforge]
-file-id = 6889002
-project-id = 412082
+[update.modrinth]
+mod-id = "fFEIiSDQ"
+version = "7Z1u8P8P"

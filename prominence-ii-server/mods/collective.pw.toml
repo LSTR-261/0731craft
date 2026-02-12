@@ -3,11 +3,11 @@ filename = "collective-1.20.1-8.12.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "b61e92edd30c4dcc9a578db7ad0e3802077f8bf8"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/Cq0K5Ked/collective-1.20.1-8.12.jar"
+hash-format = "sha512"
+hash = "95b8a6b732d950b1a139d18174351d41b37d09594780c9fa1e84de6613d83ea87fb9ee1c864145748141906d551e29a849d3795f789d115156387bfb7ec1ac34"
 
 [update]
-[update.curseforge]
-file-id = 7138945
-project-id = 342584
+[update.modrinth]
+mod-id = "e0M1UDsY"
+version = "Cq0K5Ked"

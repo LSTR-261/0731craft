@@ -3,11 +3,11 @@ filename = "techreborn-player-ability-lib-compat-0.0.2.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "64aab06aafbb3a0c9bca4d72cd77f7d9dae0d542"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/tdpYbREv/versions/3w1ve47o/techreborn-player-ability-lib-compat-0.0.2.1.jar"
+hash-format = "sha512"
+hash = "a78a76cc1c3d41e309efc9d913ab14c1aaa4cdfa735641fc82a0edc07d4e7206a3fbc664483b2c5ff025dfbf4e62934f05759e6a7ac76ebfce545806dc6820e9"
 
 [update]
-[update.curseforge]
-file-id = 6437769
-project-id = 1005560
+[update.modrinth]
+mod-id = "tdpYbREv"
+version = "3w1ve47o"

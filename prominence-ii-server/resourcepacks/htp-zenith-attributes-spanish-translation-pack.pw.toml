@@ -1,13 +1,13 @@
 name = "[HTP] Zenith Attributes | Spanish Translation Pack"
 filename = "HTP-Zenith_attributes-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "047e11b86833fe7921a4986fb48a6b3c5bac9547"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/kg7D7P2k/versions/hFesZshm/HTP-Zenith_attributes-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "f2678a4e5bf8238e83cf955610a4f0ee9d0e6e1f1a11ebaf236a7624b3448d19086f4926ff8738c34c9f91fdf482fdbb7a767ebd6096a29aea771be417469b1b"
 
 [update]
-[update.curseforge]
-file-id = 7194236
-project-id = 1380005
+[update.modrinth]
+mod-id = "kg7D7P2k"
+version = "hFesZshm"

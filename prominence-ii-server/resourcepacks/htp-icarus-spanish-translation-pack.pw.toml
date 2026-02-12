@@ -1,13 +1,13 @@
 name = "[HTP] Icarus | Spanish Translation Pack"
 filename = "HTP-Icarus-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "06ea553875e038b57e8a987efa172e4fc4cf70b7"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/3Gc8VoVk/versions/WpjUdljn/HTP-Icarus-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "378b64379203a8b836632096d4bda1ee42a5dabd06d30097407268c6315ffcf0b2acaf468db2ee33e6f4d5ca331be3683f954d96eff44219ba0f51431c61087a"
 
 [update]
-[update.curseforge]
-file-id = 6932870
-project-id = 1335601
+[update.modrinth]
+mod-id = "3Gc8VoVk"
+version = "WpjUdljn"

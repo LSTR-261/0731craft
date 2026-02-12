@@ -1,13 +1,13 @@
 name = "Spellblades' Frosty Deathchill"
 filename = "Frosty-Deathchill.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "63393f8bb5148b99a03099ca5c636e20f090a74d"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/zMki5qeL/versions/AARwoXsy/Frosty-Deathchill.zip"
+hash-format = "sha512"
+hash = "34660b63b28adee563e55f438490c32fb8dbfe494aa640362d5519fe14c9580324eff98550dcb31d56cd61659923e1c3d2cfe33102ffda6773d84c127a40cbd5"
 
 [update]
-[update.curseforge]
-file-id = 5038452
-project-id = 963042
+[update.modrinth]
+mod-id = "zMki5qeL"
+version = "AARwoXsy"

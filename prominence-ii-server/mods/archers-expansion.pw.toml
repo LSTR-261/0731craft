@@ -3,11 +3,11 @@ filename = "archers-expansion-0.2.5-1.20.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "8cfc1290b0fc621e29dfff830ecd91518c403672"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/1BHIIm4m/versions/Gu24hRRl/archers-expansion-0.2.5-1.20.1.jar"
+hash-format = "sha512"
+hash = "7ff687dbbd416fb5d662a306e886d2fbc7e8feba76f817531bf724e605457b7f854eee4e754c57ade6129d96f96428f50ea9a8417505b59c98fa9d33024b606c"
 
 [update]
-[update.curseforge]
-file-id = 6921946
-project-id = 1109024
+[update.modrinth]
+mod-id = "1BHIIm4m"
+version = "Gu24hRRl"

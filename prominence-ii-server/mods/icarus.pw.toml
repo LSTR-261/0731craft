@@ -3,11 +3,11 @@ filename = "Icarus-Fabric-2.12.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "4f77f1247cc3ee1162bcd8b56f0863c0f01ebbe3"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/Dw7M6XKW/versions/wXExPVEa/Icarus-Fabric-2.12.0.jar"
+hash-format = "sha512"
+hash = "7379724d01063e0153f444fe5f4d51fb592a7411308b2a5d161ad3728730bcfee8b510151055e936bdf5e4b6f0b8909a3bba2085b7fccfc7e78e13e8b4400f1c"
 
 [update]
-[update.curseforge]
-file-id = 6214830
-project-id = 428151
+[update.modrinth]
+mod-id = "Dw7M6XKW"
+version = "wXExPVEa"

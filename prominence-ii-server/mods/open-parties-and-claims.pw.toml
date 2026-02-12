@@ -3,11 +3,11 @@ filename = "open-parties-and-claims-fabric-1.20.1-0.25.5.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "2e206214934d053f3e6e34bca6b9fc13d81e873c"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/gF3BGWvG/versions/T2Gpqmeu/open-parties-and-claims-fabric-1.20.1-0.25.5.jar"
+hash-format = "sha512"
+hash = "915c90ee9b8c326331e0bafcbe8e51e56956734feb14d475569dd1f4151145e832969097f03f021f5109b4f6984efe96d3e88e2ddd085a6692addbdfb4dd9c0a"
 
 [update]
-[update.curseforge]
-file-id = 6866363
-project-id = 636608
+[update.modrinth]
+mod-id = "gF3BGWvG"
+version = "T2Gpqmeu"

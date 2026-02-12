@@ -1,13 +1,13 @@
 name = "[HTP] Twigs | Spanish Translation Pack"
 filename = "HTP-Twigs-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "f91977d0545b85e9d2323624eea494ecd0ddd356"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/FqJvCsOH/versions/eIU7ij6m/HTP-Twigs-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "3a6f91a2cdd9f3ae108b0d680f00088b8f83031f196ab36d6a256e1155c5ed587de425041b02573a294e3ec398d97d32dca1a019277f72e4d23efa095669b5c5"
 
 [update]
-[update.curseforge]
-file-id = 6932835
-project-id = 1335592
+[update.modrinth]
+mod-id = "FqJvCsOH"
+version = "eIU7ij6m"

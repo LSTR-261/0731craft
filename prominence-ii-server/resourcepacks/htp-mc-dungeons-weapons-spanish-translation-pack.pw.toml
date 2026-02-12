@@ -1,13 +1,13 @@
 name = "[HTP] MC Dungeons Weapons | Spanish Translation Pack"
 filename = "HTP-Mcdw-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "1f917c360402f674954b171f45987c0d48335ae2"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/BBf2hpDQ/versions/W2S03CIZ/HTP-Mcdw-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "8de0436e7f4057beae7691c3a4959a6f55b0019f1da67a9680507e8760fc904d3c5f400c117bffe42dd17b3c32314a45b20f3563cc388bac49c190c66a477c73"
 
 [update]
-[update.curseforge]
-file-id = 6932813
-project-id = 1335586
+[update.modrinth]
+mod-id = "BBf2hpDQ"
+version = "W2S03CIZ"

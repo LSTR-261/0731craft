@@ -1,13 +1,13 @@
 name = "[HTP] Amadments | Spanish Translation Pack"
 filename = "HTP-Amendments-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "20d01c80d71fb0993f8ddd265b38bea80918c08d"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/BThI9XVo/versions/lXwbuI19/HTP-Amendments-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "0bebf42c4c4534ea0e9858102361fd3493f330ec10ffe0d78ae8000a622a850b52b1c216472b914b52fb03db50c4ed10968641deb27abad0bd59c42a638a7f27"
 
 [update]
-[update.curseforge]
-file-id = 7194289
-project-id = 1380031
+[update.modrinth]
+mod-id = "BThI9XVo"
+version = "lXwbuI19"

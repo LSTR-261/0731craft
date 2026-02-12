@@ -1,0 +1,13 @@
+name = "Essential Mod"
+filename = "Essential_1-3-10-1_fabric_1-20-1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/k2ZPuTBm/versions/NzXyek1D/Essential_1-3-10-1_fabric_1-20-1.jar"
+hash-format = "sha512"
+hash = "968a3876c9cf571bee9e78f6d6620d38be4e088643924e62dc77ecfff20a37bd062c05103dac2d471073f09318c8ebc26c3de8a17a0fc836c1e850e8e94c059b"
+
+[update]
+[update.modrinth]
+mod-id = "k2ZPuTBm"
+version = "NzXyek1D"

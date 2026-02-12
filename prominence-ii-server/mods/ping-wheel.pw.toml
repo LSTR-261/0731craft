@@ -3,11 +3,11 @@ filename = "Ping-Wheel-1.11.0-fabric-1.20.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "c02f5f61ca8d63b51726472c4e59cb7cede64817"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/QQXAdCzh/versions/KRJRFVO3/Ping-Wheel-1.11.0-fabric-1.20.1.jar"
+hash-format = "sha512"
+hash = "b50353b017dbe9944ab6ab83e6ff79dc294a93a666563d125e15a3e162272a7826ba0fea2b8e7fe8d12ea6a9ee3ed97e18e4843af213c057e1c113bd7266a467"
 
 [update]
-[update.curseforge]
-file-id = 6941094
-project-id = 734339
+[update.modrinth]
+mod-id = "QQXAdCzh"
+version = "KRJRFVO3"

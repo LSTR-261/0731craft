@@ -3,11 +3,11 @@ filename = "bewitchment-tweaks-1.0.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "47dd22cdccbff445717c6075475c28eb8ef3c2cb"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/9Ue9jzVu/versions/WTIeeWsU/bewitchment-tweaks-1.0.0.jar"
+hash-format = "sha512"
+hash = "26da9b3a63f0745fe4307a605973f3b5244910b0ccf24725f9c4e7fb6ffb80484a09f0c01ff9e4856f409a507c8065f31024cc9b6111a4bc069e741d1409bcaf"
 
 [update]
-[update.curseforge]
-file-id = 7432090
-project-id = 1423426
+[update.modrinth]
+mod-id = "9Ue9jzVu"
+version = "WTIeeWsU"

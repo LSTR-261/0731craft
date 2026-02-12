@@ -3,11 +3,11 @@ filename = "PigPen-Fabric-1.20.1-15.0.2.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "81f7499a910f3e9e644687afdf6aa8dcafec6ae9"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/2xZPITh8/versions/lhfkHQku/PigPen-Fabric-1.20.1-15.0.2.jar"
+hash-format = "sha512"
+hash = "9bf12e7df647d78f6dd8b4ddc6674e481e9e1bd20a2ac98ce0e470dd77e8df8aa50e2d40db33be0b902d2512c87a40427f7ba0a433ebaba8e9efaef32be9b476"
 
 [update]
-[update.curseforge]
-file-id = 4714774
-project-id = 396234
+[update.modrinth]
+mod-id = "2xZPITh8"
+version = "lhfkHQku"

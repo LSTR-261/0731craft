@@ -1,13 +1,13 @@
 name = "[HTP] Extended AE | Spanish Translation Pack"
 filename = "HTP-Extendedae-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "6ba22030873059a195507df3f903d079c78a0b9e"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/IIdvkT4S/versions/p7u57GSs/HTP-Extendedae-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "edec2b156f8f1cc4e1df9b04eda54c8272f5b903ff387bdc2fd7f9f6485877129432ead7d06e597cad42b195aaec47fcdbb67666caca25c2bd93c3522dad8985"
 
 [update]
-[update.curseforge]
-file-id = 6934566
-project-id = 1335931
+[update.modrinth]
+mod-id = "IIdvkT4S"
+version = "p7u57GSs"

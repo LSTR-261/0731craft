@@ -3,11 +3,11 @@ filename = "aaa_particles-1.20.1-1.4.7-fabric.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "11db12648327a389197867607c134f0c8ca4d057"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/En8uHTOK/versions/8QXSm2Kh/aaa_particles-1.20.1-1.4.7-fabric.jar"
+hash-format = "sha512"
+hash = "31e0167c464db783340779b598672e943d9dd26956f63d938d3cf9ff7110b94609eb751284e1defea59ce0fc46065f9e230132537cef73e715b83e2e947cd3a9"
 
 [update]
-[update.curseforge]
-file-id = 5834240
-project-id = 979809
+[update.modrinth]
+mod-id = "En8uHTOK"
+version = "8QXSm2Kh"

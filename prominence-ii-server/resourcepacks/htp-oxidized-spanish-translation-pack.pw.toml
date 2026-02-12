@@ -1,13 +1,13 @@
 name = "[HTP] Oxidized | Spanish Translation Pack"
 filename = "HTP-Oxidized-TranslationPack-v1.0.0.zip"
-side = "both"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "653975d64f29109becd71f8e6039c1cb2d91dde7"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/T47axCaB/versions/eWaQRr2L/HTP-Oxidized-TranslationPack-v1.0.0.zip"
+hash-format = "sha512"
+hash = "f2284efa6eae63d06a16c8f19edf9a3754b0108900f01016b97f1a8fc0539edf4bb50cc33f6d16a0aa28cd6f60e8dbd2e030e763f3f52333aa88455476f128a5"
 
 [update]
-[update.curseforge]
-file-id = 6934842
-project-id = 1335982
+[update.modrinth]
+mod-id = "T47axCaB"
+version = "eWaQRr2L"
